@@ -12,32 +12,33 @@ const html = `<!DOCTYPE html>
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#000000;">Dinner is at 7.30. A murder is not ruled out. Clue opens in Soho, 5 March 2027.</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#000000" style="background:#000000;"><tr><td align="center" style="padding:24px 12px;">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="${INK}" style="width:600px;max-width:100%;background:${INK};border-radius:12px;overflow:hidden;">
- <tr><td style="padding:30px 40px 6px 40px;"><a href="${SITE}"><img src="${SITE}/logos/png/vtw-lockup-cream.png" width="150" alt="VTW Productions" style="display:block;border:0;width:150px;height:auto;"></a></td></tr>
- <tr><td style="padding:0;"><img src="${SITE}/email/vtw-welcome-hero.png" width="600" alt="You're on the guest list. Mind the candlestick." style="display:block;border:0;width:100%;max-width:600px;height:auto;"></td></tr>
- <tr><td style="padding:34px 40px 8px 40px;font-family:${SANS};font-size:17px;line-height:1.6;color:${CREAM};">
-  <p style="margin:0 0 16px 0;">Well, well. Look who's turned up.</p>
+ <tr><td style="padding:0;line-height:0;font-size:0;"><a href="${SITE}"><img src="${SITE}/email/vtw-welcome-hero.jpg" width="600" alt="VTW Productions. You're on the guest list. Mind the candlestick." style="display:block;border:0;width:100%;max-width:600px;height:auto;"></a></td></tr>
+ <tr><td style="padding:0;line-height:0;font-size:0;"><img src="${SITE}/email/vtw-welcome-strip.png" width="600" alt="Live at the Phoenix Artist Club, Soho. Clue, 5 to 20 March 2027. Tickets on sale now." style="display:block;border:0;width:100%;max-width:600px;height:auto;"></td></tr>
+ <tr><td style="padding:38px 40px 6px 40px;font-family:${SANS};font-size:18px;line-height:1.65;color:${CREAM};">
+  <p style="margin:0 0 18px 0;font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:30px;line-height:1.15;color:${CREAM};">Well, well. Look who&rsquo;s turned up.</p>
   <p style="margin:0 0 16px 0;">You're officially on the VTW Productions list, which means you'll hear about tickets, casting and behind-the-curtain gossip before anyone else. We're a brand new London theatre company, founded by Henry Calvert and named for Valerie and Tom Webster. Our first trick is a murder mystery. Obviously.</p>
  </td></tr>
- <tr><td style="padding:6px 40px 14px 40px;">
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${CREAM}" style="background:${CREAM};border-radius:10px;"><tr><td style="padding:20px 24px;font-family:${MONO};font-size:13px;line-height:1.9;color:${INK};">
-   <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#6b665c;padding-bottom:6px;">Case file No. 001 &middot; Confidential</div>
-   <b>SUSPECT:</b> You<br>
-   <b>MOTIVE:</b> Suspiciously good taste in theatre<br>
-   <b>WEAPON:</b> A candlestick (provisional)<br>
-   <b>ALIBI:</b> On our mailing list the whole time<br>
-   <b>VERDICT:</b> Welcome. Dress for dinner.
+ <tr><td style="padding:14px 40px 18px 40px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${CREAM}" style="background:${CREAM};border-radius:10px;"><tr><td style="padding:22px 26px 8px 26px;font-family:${MONO};font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#6b665c;">Case file No. 001 &middot; Confidential<span style="float:right;color:${RED};">&#9733;</span></td></tr>
+  <tr><td style="padding:0 26px;"><div style="border-top:2px dashed #b9b3a6;line-height:1px;font-size:1px;">&nbsp;</div></td></tr>
+  <tr><td style="padding:10px 26px 24px 26px;font-family:${MONO};font-size:14px;line-height:2;color:${INK};">
+   <b style="color:${RED};">SUSPECT</b>&nbsp; You<br>
+   <b style="color:${RED};">MOTIVE</b>&nbsp;&nbsp; Suspiciously good taste in theatre<br>
+   <b style="color:${RED};">WEAPON</b>&nbsp;&nbsp; A candlestick (provisional)<br>
+   <b style="color:${RED};">ALIBI</b>&nbsp;&nbsp;&nbsp; On our mailing list the whole time<br>
+   <b style="color:${RED};">VERDICT</b>&nbsp; Welcome. Dress for dinner.
   </td></tr></table>
  </td></tr>
- <tr><td style="padding:12px 40px 8px 40px;">
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #2a2a2a;border-radius:10px;"><tr><td style="padding:22px 24px;">
-   <div style="font-family:${MONO};font-size:11px;letter-spacing:2px;text-transform:uppercase;color:${GREY};">(First on the bill) Live on stage</div>
-   <div style="font-family:Impact,'Arial Narrow Bold',${SANS};font-size:44px;line-height:1;text-transform:uppercase;color:${CREAM};padding-top:10px;">Clue</div>
-   <div style="font-family:${SANS};font-size:15px;line-height:1.6;color:${CREAM};padding-top:10px;">5&ndash;20 March 2027 &middot; Fridays and Saturdays, 7.30pm<br>Phoenix Artist Club, 1 Phoenix Street, Soho, WC2H 8BU</div>
-   <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:18px;"><tr><td bgcolor="${RED}" style="background:${RED};border-radius:999px;"><a href="${SITE}/#tickets" style="display:inline-block;padding:13px 24px;font-family:${MONO};font-size:12px;letter-spacing:2px;text-transform:uppercase;color:${INK};text-decoration:none;font-weight:bold;">Book your seat &rarr;</a></td></tr></table>
+ <tr><td style="padding:0 40px;line-height:0;font-size:0;"><a href="${SITE}/#clue"><img src="${SITE}/email/vtw-welcome-clue.png" width="520" alt="Clue. One storm. One mansion. Everyone's a suspect." style="display:block;border:0;width:100%;max-width:520px;height:auto;border-radius:10px 10px 0 0;"></a></td></tr>
+ <tr><td style="padding:0 40px 8px 40px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#6b0f16" style="background:#6b0f16;border-radius:0 0 10px 10px;"><tr><td style="padding:2px 34px 30px 34px;">
+   <div style="border-top:1px dashed #a85a60;line-height:1px;font-size:1px;margin-bottom:18px;">&nbsp;</div>
+   <div style="font-family:${SANS};font-size:16px;line-height:1.7;color:#f4ede0;">5&ndash;20 March 2027 &middot; Fridays and Saturdays, 7.30pm<br>Phoenix Artist Club, 1 Phoenix Street, Soho, WC2H 8BU</div>
+   <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:20px;"><tr><td bgcolor="#f4ede0" style="background:#f4ede0;border-radius:999px;"><a href="${SITE}/#tickets" style="display:inline-block;padding:15px 28px;font-family:${MONO};font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#6b0f16;text-decoration:none;font-weight:bold;">Book your seat &#8599;</a></td></tr></table>
   </td></tr></table>
  </td></tr>
- <tr><td style="padding:22px 40px 8px 40px;font-family:${SANS};font-size:15px;line-height:1.6;color:${CREAM};">
-  <p style="margin:0 0 14px 0;">Got a gang of six or more? <a href="${SITE}/#tickets" style="color:${RED};text-decoration:underline;">Tell us the occasion</a> and we\'ll plot something. Or just hit reply &mdash; a real human (probably not the culprit) will answer.</p>
+ <tr><td style="padding:22px 40px 8px 40px;font-family:${SANS};font-size:16px;line-height:1.65;color:${CREAM};">
+  <p style="margin:0 0 14px 0;">Got a gang of six or more? <a href="${SITE}/#tickets" style="color:#ff6b57;text-decoration:underline;">Tell us the occasion</a> and we'll plot something. Or just hit reply &mdash; a real human (probably not the culprit) will answer.</p>
  </td></tr>
  <tr><td style="padding:10px 40px 0 40px;"><div style="height:1px;background:#2a2a2a;line-height:1px;font-size:1px;">&nbsp;</div></td></tr>
  <tr><td style="padding:20px 40px 34px 40px;font-family:${MONO};font-size:11px;line-height:1.8;letter-spacing:1px;color:${GREY};">

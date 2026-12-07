@@ -1,5 +1,6 @@
 [build]
   publish = "."
+  functions = "netlify/functions"
 
 # HTTPS is provided by Netlify automatically (free certificate) and HTTP is redirected to HTTPS.
 # Security headers live in the _headers file.

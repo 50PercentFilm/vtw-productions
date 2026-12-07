@@ -11,10 +11,12 @@ exports.handler = async (event) => {
   const to = String(data.email || '').trim();
   if (data['bot-field'] || !/^\S+@\S+\.\S+$/.test(to) || to.length > 254) return { statusCode: 200, body: 'skipped' };
 
-  const key = process.env.RESEND_API_KEY;
+  const key = String(process.env.RESEND_API_KEY || '').replace(/\s+/g, '');
   if (!key) { console.log('RESEND_API_KEY is not set; welcome email not sent'); return { statusCode: 200, body: 'no key' }; }
 
-  const res = await fetch('https://api.resend.com/emails', {
+  let res;
+  try {
+    res = await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' },
     body: JSON.stringify({
@@ -24,7 +26,11 @@ exports.handler = async (event) => {
       subject, html, text,
       headers: { 'List-Unsubscribe': '<mailto:info@vtw-productions.com?subject=Unsubscribe>' }
     })
-  });
+    });
+  } catch (err) {
+    console.error('welcome email fetch failed:', err && err.message, err && err.cause && (err.cause.code || err.cause.message));
+    return { statusCode: 502, body: 'fetch failed: ' + (err && err.message) };
+  }
   const out = await res.text();
   console.log('welcome email', res.status, out);
   return { statusCode: res.ok ? 200 : 502, body: out };
